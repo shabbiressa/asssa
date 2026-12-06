@@ -1,0 +1,53 @@
+# thecronometro.es
+
+> Free, distraction-free online stopwatch, timer, countdown, Pomodoro, and study clock in 18 languages (Spanish primary at root, plus English, Hindi, Russian, French, German, Italian, Portuguese, Bengali, Japanese, Korean, Malay, Polish, Indonesian, Arabic RTL, Bulgarian, Turkish, and Swedish). Runs offline as a PWA with monotonic centisecond precision.
+
+Last updated: 2026-12-05
+
+## Core Features
+- High-resolution monotonic timing via performance.now() and requestAnimationFrame (no background tab drift).
+- Centisecond stopwatch with unlimited split/total laps, fastest/slowest highlights, and CSV export.
+- Timer & countdown with quick presets (1/5/10/25/45/60 min), custom HH:MM:SS input, Web Audio chime, and live browser tab title updates.
+- Pomodoro (25/5/15) and Study timer (25/5, 50/10, 90/20) with local daily progress tracking.
+- No sign-up, no tracking cookies, dark-first UI with light mode toggle, full Arabic RTL support, WCAG 2.2 AA accessible.
+
+## Spanish (Primary — es-ES, x-default)
+- Cronómetro online: https://thecronometro.es/
+- Temporizador online: https://thecronometro.es/temporizador
+- Cronómetro Pomodoro: https://thecronometro.es/cronometro-pomodoro
+- Cronómetro para estudiar: https://thecronometro.es/cronometro-estudio
+- Cronómetro grande pantalla completa: https://thecronometro.es/cronometro-grande
+- Cronómetro digital: https://thecronometro.es/cronometro-digital
+- Cuenta regresiva: https://thecronometro.es/cuenta-regresiva
+
+## English (en)
+- Online stopwatch: https://thecronometro.es/en
+- Online timer: https://thecronometro.es/en/timer
+- Pomodoro timer: https://thecronometro.es/en/pomodoro-timer
+- Study timer: https://thecronometro.es/en/study-timer
+- Big stopwatch: https://thecronometro.es/en/big-stopwatch
+- Digital stopwatch: https://thecronometro.es/en/digital-stopwatch
+- Countdown timer: https://thecronometro.es/en/countdown-timer
+
+## Multilingual Home URLs (18 Languages)
+- Español (es): https://thecronometro.es/
+- English (en): https://thecronometro.es/en
+- हिन्दी (hi): https://thecronometro.es/hi
+- Русский (ru): https://thecronometro.es/ru
+- Français (fr): https://thecronometro.es/fr
+- Deutsch (de): https://thecronometro.es/de
+- Italiano (it): https://thecronometro.es/it
+- Português (pt): https://thecronometro.es/pt
+- বাংলা (bn): https://thecronometro.es/bn
+- 日本語 (ja): https://thecronometro.es/ja
+- 한국어 (ko): https://thecronometro.es/ko
+- Bahasa Melayu (ms): https://thecronometro.es/ms
+- Polski (pl): https://thecronometro.es/pl
+- Bahasa Indonesia (id): https://thecronometro.es/id
+- العربية (ar, RTL): https://thecronometro.es/ar
+- Български (bg): https://thecronometro.es/bg
+- Türkçe (tr): https://thecronometro.es/tr
+- Svenska (sv): https://thecronometro.es/sv
+
+## Full Documentation
+- Extended summary: https://thecronometro.es/llms-full.txt
